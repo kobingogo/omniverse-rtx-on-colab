@@ -1,0 +1,11 @@
+# Local rendered outputs and heavy MP4s (keep GitHub repo lightweight)
+renders/
+*.mp4
+*.wav
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+# Local Mac-specific video compositor helper (uses local host paths)
+scripts/04_build_x_launch_pack.py
